@@ -13,4 +13,4 @@ Apple now introduced [App Transport Security](https://developer.apple.com/librar
       <key>NSAllowsArbitraryLoads</key>
           <true/>
     </dict>
-You could delete these code after you login.
+###Delete these code after you login.
